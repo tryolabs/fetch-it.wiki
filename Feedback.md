@@ -5,3 +5,6 @@
 
 **From David Graham - github.com/dgraham**
 * Function builder pattern similar to github.com/mjackson/http-client
+
+**From Matthew Andrews - github.com/matthew-andrews**
+* Suggest to /whatwg/fetch
