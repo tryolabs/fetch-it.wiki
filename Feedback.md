@@ -8,3 +8,7 @@
 
 **From Matthew Andrews - github.com/matthew-andrews**
 * Suggest to /whatwg/fetch
+
+
+**From Christian Alfoni - github.com/christianalfoni**
+* Getting more info on the middlewares at the beginning of the README. Give a code example of how you would typically use it. For example how to "hide" the 'response.json()' stuff, how you could add middleware to throw exceptions on typical statusCodes. 
